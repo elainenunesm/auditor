@@ -133,23 +133,23 @@ window.AULA_DATA = {
         paiId: ''
       },
       {
-        id: "n2",
-        texto: "",
-        paiId: "n1",
-        alternativas: [
-          "Arrecadação de tributos",
-          "Distribuição de tributos"
-        ],
-        lacuna: true,
-        correta: 0
-      },
-      {
         id: "n3",
         texto: "",
         paiId: "n1",
         alternativas: [
           "Criação dos tributos",
           "Extinguir os tributos"
+        ],
+        lacuna: true,
+        correta: 0
+      },
+      {
+        id: "n2",
+        texto: "",
+        paiId: "n1",
+        alternativas: [
+          "Arrecadação de tributos",
+          "Distribuição de tributos"
         ],
         lacuna: true,
         correta: 0
