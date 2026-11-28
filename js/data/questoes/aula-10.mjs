@@ -41,7 +41,7 @@ window.AULA_DATA = {
     tipo: "nenhum",
     texto: "Termos Importantes.",
     conclusao: "\n* Objetivo ou finalidade — Fornecer informações aos usuários para a tomada de decisões.\n",
-    obs: "É para isso que a contabilidade existe, fornecer informações.",
+    obs: "tsÉ para isso que exia contabilidade existe, fornecer informações.",
     pontos: [],
     textoDestaque: [
       0,
